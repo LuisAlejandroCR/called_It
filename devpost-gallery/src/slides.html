@@ -1,0 +1,160 @@
+<!doctype html>
+<!-- slides.html: Devpost gallery slides for Called It, one 1500x1000 slide per URL hash (#1..#6).
+     Rendered to JPG with headless Chrome; frames come from called-it-demo.mp4. -->
+<html><head><meta charset="utf-8">
+<style>
+  :root { --bg:#0d0a1f; --bg2:#1b1240; --ink:#f4f1ff; --mute:#a59cc9; --acc:#8b5cf6; --acc2:#22d3ee;
+          --yes:#34d399; --unk:#fbbf24; --red:#f43f5e; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:1500px; height:1000px; overflow:hidden; background:var(--bg); }
+  body { font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; color:var(--ink); }
+  .s { display:none; position:relative; width:1500px; height:1000px; overflow:hidden;
+       background: radial-gradient(1200px 700px at 85% 10%, #3b1d8f55, transparent 60%),
+                   radial-gradient(900px 600px at 0% 100%, #0e749033, transparent 60%), var(--bg); }
+  .s.on { display:block; }
+  .grid { position:absolute; inset:0; background-image:
+          linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg,#ffffff08 1px, transparent 1px);
+          background-size:50px 50px; mask-image:radial-gradient(circle at 50% 40%, #000 30%, transparent 80%); }
+  .kick { font:700 22px/1 "Cascadia Code",Consolas,monospace; letter-spacing:.18em; color:var(--acc2); text-transform:uppercase; }
+  h1 { font-weight:800; letter-spacing:-.03em; line-height:.95; }
+  .mono { font-family:"Cascadia Code",Consolas,monospace; }
+  .num { position:absolute; right:70px; bottom:40px; font:800 220px/1 "Segoe UI"; color:#ffffff07; }
+  .logo { display:flex; align-items:center; gap:14px; font-weight:800; font-size:30px; }
+  .check { width:44px; height:44px; border-radius:12px; background:linear-gradient(135deg,var(--acc),#6d28d9);
+           display:grid; place-items:center; font-size:26px; box-shadow:0 0 40px #8b5cf688; }
+  .card { background:#ffffff0d; border:1px solid #ffffff1f; border-radius:22px; backdrop-filter:blur(10px); }
+  .pill { display:inline-block; padding:8px 16px; border-radius:999px; font:700 18px/1 "Cascadia Code",Consolas,monospace; }
+  .cam { background:url(f50.png) no-repeat; border-radius:18px; position:relative; overflow:hidden; }
+  .zone { position:absolute; border:3px solid var(--acc2); box-shadow:0 0 0 9999px #0008, 0 0 30px var(--acc2); border-radius:6px; }
+  .zone::after { content:"ZONE"; position:absolute; top:-30px; left:-3px; background:var(--acc2); color:#04222a;
+                 font:800 14px/1 Consolas,monospace; padding:6px 8px; border-radius:4px 4px 0 0; }
+  .shot { border-radius:16px; box-shadow:0 40px 120px #000a, 0 0 0 1px #ffffff22; }
+</style></head><body>
+
+<!-- 1 · cover -->
+<section class="s" id="s1"><div class="grid"></div>
+  <img src="f25.png" class="shot" style="position:absolute; width:1100px; right:-260px; top:170px; transform:perspective(1600px) rotateY(-18deg) rotateX(6deg) rotate(-2deg);">
+  <div style="position:absolute; left:90px; top:110px; width:700px;">
+    <div class="logo"><div class="check">✓</div>Called It</div>
+    <h1 style="font-size:118px; margin-top:70px;">Chat<br>calls it.</h1>
+    <h1 style="font-size:118px; color:var(--acc);">The camera<br>settles it.</h1>
+    <p style="font-size:30px; color:var(--mute); margin-top:40px;">Every call leaves a receipt.</p>
+    <div style="margin-top:50px; display:flex; gap:12px;">
+      <span class="pill" style="background:#8b5cf633; color:#c4b5fd;">Codex × TwitchCon</span>
+      <span class="pill" style="background:#22d3ee22; color:var(--acc2);">Twitch EventSub</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · chat calls it -->
+<section class="s" id="s2"><div class="grid"></div><div class="num">01</div>
+  <div style="position:absolute; left:90px; top:100px;">
+    <div class="kick">Step 1 · Chat</div>
+    <h1 style="font-size:96px; margin-top:24px;">A message<br>becomes a <span style="color:var(--acc)">call</span>.</h1>
+  </div>
+  <div class="card" style="position:absolute; left:90px; top:430px; width:600px; padding:28px; font-size:24px;">
+    <div style="color:var(--mute); font-size:18px; margin-bottom:18px;" class="mono">STREAM CHAT</div>
+    <p style="opacity:.45; margin:10px 0;"><b style="color:#f472b6">pixel_mo</b> lol that pot</p>
+    <p style="opacity:.6; margin:10px 0;"><b style="color:#60a5fa">kat</b> he's going to burn it</p>
+    <p style="margin:14px 0; padding:14px 16px; background:#8b5cf62e; border-left:4px solid var(--acc); border-radius:8px;">
+      <b style="color:#facc15">sam_r</b> <span class="mono" style="color:#c4b5fd">!call</span> the pot boils over</p>
+    <p style="opacity:.45; margin:10px 0;"><b style="color:#34d399">nova</b> no way</p>
+  </div>
+  <div style="position:absolute; left:720px; top:600px; font-size:70px; color:var(--acc2);">→</div>
+  <div class="card" style="position:absolute; left:820px; top:400px; width:590px; padding:34px; background:#f8f7ff; color:#141026;">
+    <span class="pill" style="background:#ede9fe; color:#6d28d9;">● NEW PROPOSAL</span>
+    <h2 style="font-size:40px; margin:22px 0 10px; letter-spacing:-.02em;">Will the pot boil over?</h2>
+    <p style="color:#5b5675; font-size:20px;">Signed EventSub <span class="mono">channel.chat.message</span></p>
+    <div style="display:flex; gap:12px; margin-top:28px;">
+      <div style="flex:1; background:#2563eb; color:#fff; text-align:center; padding:16px; border-radius:12px; font-weight:700; font-size:20px;">Approve</div>
+      <div style="flex:1; border:2px solid #d4d0e6; text-align:center; padding:16px; border-radius:12px; font-weight:700; font-size:20px;">Reject</div>
+    </div>
+    <p style="color:#8a85a3; font-size:16px; margin-top:18px;">The streamer decides. Viewers are stored as pseudonyms.</p>
+  </div>
+</section>
+
+<!-- 3 · camera checks -->
+<section class="s" id="s3"><div class="grid"></div><div class="num">02</div>
+  <div style="position:absolute; left:90px; top:100px;">
+    <div class="kick">Step 2 · Camera</div>
+    <h1 style="font-size:96px; margin-top:24px;">Only the zone<br>is <span style="color:var(--acc2)">watched</span>.</h1>
+  </div>
+  <div class="cam shot" style="position:absolute; left:90px; top:400px; width:820px; height:470px; background-size:1640px auto; background-position:-275px -235px;">
+  </div>
+  <div style="position:absolute; left:960px; top:400px; width:450px; display:flex; flex-direction:column; gap:18px;">
+    <div class="card" style="padding:24px;"><div class="mono" style="color:var(--mute); font-size:16px;">RULE · WRITTEN IN CODE</div>
+      <div style="font-size:24px; margin-top:8px;">≥ 20% of pixels in the zone are strongly red</div></div>
+    <div class="card" style="padding:24px;"><div class="mono" style="color:var(--mute); font-size:16px;">LEAVES THE BROWSER</div>
+      <div class="mono" style="font-size:20px; margin-top:10px; color:var(--yes);">metrics + sha256</div>
+      <div class="mono" style="font-size:15px; margin-top:6px; color:var(--mute); word-break:break-all;">9f2c…e41a</div></div>
+    <div class="card" style="padding:24px; border-color:#f43f5e66;"><div class="mono" style="color:var(--mute); font-size:16px;">NEVER LEAVES</div>
+      <div style="font-size:24px; margin-top:8px;"><s style="color:var(--red)">the image</s></div></div>
+  </div>
+</section>
+
+<!-- 4 · unknown -->
+<section class="s" id="s4"><div class="grid"></div><div class="num">03</div>
+  <div class="cam" style="position:absolute; inset:0; border-radius:0; background-size:3000px auto; background-position:-600px -450px; filter:brightness(.12) blur(8px) saturate(.4);"></div>
+  <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;">
+    <div class="kick" style="color:var(--unk);">Camera covered · too dark · missing</div>
+    <div style="margin:40px 0; padding:20px 70px; border:10px solid var(--unk); color:var(--unk); border-radius:24px; font:900 190px/1 'Segoe UI'; letter-spacing:.02em; transform:rotate(-4deg); box-shadow:0 0 120px #fbbf2455, inset 0 0 60px #fbbf2422;">UNKNOWN</div>
+    <h1 style="font-size:72px;">Doubt cancels the call.</h1>
+    <p style="font-size:32px; color:var(--mute); margin-top:18px;">It is never turned into a <b style="color:var(--red)">NO</b>. A wrong verdict costs more trust than none.</p>
+  </div>
+</section>
+
+<!-- 5 · receipt -->
+<section class="s" id="s5"><div class="grid"></div><div class="num">04</div>
+  <div style="position:absolute; left:90px; top:130px; width:620px;">
+    <div class="kick">Step 3 · Receipt</div>
+    <h1 style="font-size:100px; margin-top:24px;">Every call<br>leaves a<br><span style="color:var(--yes)">receipt</span>.</h1>
+    <p style="font-size:28px; color:var(--mute); margin-top:36px; line-height:1.4;">Who called it, what the camera saw, which rule decided, and the human who confirmed it.</p>
+  </div>
+  <div style="position:absolute; left:820px; top:70px; width:520px; padding:44px 40px 70px; background:#fbfaf5; color:#1a1a1a; transform:rotate(3deg);
+              box-shadow:0 50px 120px #000c; font-family:'Cascadia Code',Consolas,monospace; font-size:20px; line-height:1.6;
+              -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 30px 100%;">
+    <div style="text-align:center; font-weight:800; font-size:30px; letter-spacing:.1em;">✓ CALLED IT</div>
+    <div style="text-align:center; color:#777; font-size:16px;">RECEIPT · DEMO DATA</div>
+    <div style="border-top:2px dashed #bbb; margin:20px 0;"></div>
+    <div style="display:flex; justify-content:space-between;"><span>CALL</span><span>#0042</span></div>
+    <div style="font-weight:700;">"Is the selected zone strongly red?"</div>
+    <div style="border-top:2px dashed #bbb; margin:20px 0;"></div>
+    <div style="display:flex; justify-content:space-between;"><span>ZONE</span><span>.25 .25 .5 .5</span></div>
+    <div style="display:flex; justify-content:space-between;"><span>CLOSED</span><span>16:05:12</span></div>
+    <div style="display:flex; justify-content:space-between;"><span>DECLARED</span><span>16:05:40</span></div>
+    <div style="display:flex; justify-content:space-between;"><span>RULE</span><span>red ≥ 20%</span></div>
+    <div style="display:flex; justify-content:space-between;"><span>EVIDENCE</span><span>sha256 9f2c…e41a</span></div>
+    <div style="display:flex; justify-content:space-between;"><span>CONFIRMED BY</span><span>streamer</span></div>
+    <div style="border-top:2px dashed #bbb; margin:20px 0;"></div>
+    <div style="display:flex; justify-content:space-between; font-size:30px; font-weight:800;"><span>OUTCOME</span><span style="color:#059669;">CORRECT</span></div>
+    <div style="margin-top:26px; height:56px; background:repeating-linear-gradient(90deg,#1a1a1a 0 3px,transparent 3px 6px,#1a1a1a 6px 7px,transparent 7px 11px,#1a1a1a 11px 15px,transparent 15px 17px);"></div>
+  </div>
+</section>
+
+<!-- 6 · built with codex -->
+<section class="s" id="s6"><div class="grid"></div>
+  <div style="position:absolute; left:90px; top:100px;">
+    <div class="kick">Built with Codex</div>
+    <h1 style="font-size:96px; margin-top:24px;">Nothing is done<br>until it <span style="color:var(--yes)">verifies</span>.</h1>
+  </div>
+  <div class="card mono" style="position:absolute; left:90px; top:420px; width:820px; padding:34px; background:#05030d; font-size:22px; line-height:1.9;">
+    <div style="display:flex; gap:9px; margin-bottom:20px;"><i style="width:14px;height:14px;border-radius:50%;background:#f43f5e"></i><i style="width:14px;height:14px;border-radius:50%;background:#fbbf24"></i><i style="width:14px;height:14px;border-radius:50%;background:#34d399"></i></div>
+    <div><span style="color:var(--acc2)">$</span> npm run verify</div>
+    <div><span style="color:var(--yes)">✓</span> EventSub signature, replay window, dedupe</div>
+    <div><span style="color:var(--yes)">✓</span> stale timestamps &amp; cross-channel events</div>
+    <div><span style="color:var(--yes)">✓</span> extension route never trusts viewerId</div>
+    <div><span style="color:var(--yes)">✓</span> UNKNOWN never becomes NO</div>
+    <div style="color:var(--yes); margin-top:10px;">all suites passing</div>
+  </div>
+  <div style="position:absolute; left:970px; top:420px; width:440px; display:flex; flex-direction:column; gap:22px;">
+    <div class="card" style="padding:30px;"><div style="font-size:84px; font-weight:800; line-height:1; color:var(--acc);">34</div><div style="font-size:22px; color:var(--mute);">server tests + web &amp; mobile suites</div></div>
+    <div class="card" style="padding:30px;"><div style="font-size:84px; font-weight:800; line-height:1; color:var(--acc2);">0</div><div style="font-size:22px; color:var(--mute);">runtime deps on the Node server</div></div>
+    <div style="font-size:20px; color:var(--mute);" class="mono">Node · React · Vite · Expo · Twitch</div>
+  </div>
+</section>
+
+<script>
+  const n = (location.hash || "#1").slice(1);
+  document.getElementById("s" + n).classList.add("on");
+</script>
+</body></html>
